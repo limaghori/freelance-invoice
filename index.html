@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Freelance Manager | Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav>
+        <a href="index.html">Dashboard</a>
+        <a href="clients.html">Clients</a>
+        <a href="invoices.html">Invoices</a>
+    </nav>
+
+    <main>
+        <h1>Business Summary</h1>
+        <div class="dashboard-grid">
+            <div class="card">Total Clients: <span id="stat-clients">0</span></div>
+            <div class="card">Revenue (Paid): <span id="stat-revenue">$0</span></div>
+            <div class="card">Pending Invoices: <span id="stat-unpaid">0</span></div>
+        </div>
+
+        <div id="quote-box" class="quote-container">Loading inspiration...</div>
+    </main>
+
+    <script type="module" src="./js/main.js"></script>
+</body>
+</html>

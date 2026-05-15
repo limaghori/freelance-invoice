@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invoices - Freelance Invoice App</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <style>
+        
+        body {
+            display: flex;
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f8fafc;
+        }
+    
+        nav {
+            width: 250px;
+            background-color: #1e293b;
+            min-height: 100vh;
+            padding: 2rem 1rem;
+            box-sizing: border-box;
+        }
+        nav a {
+            display: block;
+            color: #cbd5e1;
+            text-decoration: none;
+            padding: 0.75rem 1rem;
+            margin-bottom: 0.5rem;
+            border-radius: 6px;
+            font-weight: 500;
+        }
+        nav a:hover, nav a.active {
+            background-color: #334155;
+            color: white;
+        }
+
+        main {
+            flex: 1;
+            padding: 2rem;
+            box-sizing: border-box;
+        }
+        .card {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            margin-bottom: 2rem;
+        }
+        form input, form select, form button {
+            padding: 0.6rem;
+            border: 1px solid #cbd5e1;
+            border-radius: 6px;
+            font-size: 14px;
+        }
+        form button {
+            background: #16a34a;
+            color: white;
+            border: none;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        form button:hover {
+            background: #15803d;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: left;
+        }
+        th, td {
+            padding: 0.75rem;
+            border-bottom: 1px solid #e2e8f0;
+        }
+        th {
+            background: #f1f5f9;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="index.html">Dashboard</a>
+        <a href="clients.html">Clients</a>
+        <a href="invoices.html" class="active" style="background-color: #334155; color: white;">Invoices</a>
+    </nav>
+
+    <main>
+        <h1 style="margin-top: 0; color: #0f172a;">Invoice Tracking</h1>
+
+        <div class="card">
+            <h3 style="margin-top: 0; margin-bottom: 1rem;">Create Invoice</h3>
+            <form id="invoice-form" style="display: flex; gap: 12px; align-items: center; flex-wrap: wrap;">
+                
+                <select id="client-select" required style="min-width: 200px; background-color: white;">
+                    <option value="">-- Select a Client --</option>
+                </select>
+
+                <input type="text" id="title" placeholder="Service Title" required style="flex: 1; min-width: 180px;">
+
+                <input type="number" id="amount" placeholder="Amount ($)" required style="width: 120px;">
+
+                <input type="date" id="date" required>
+
+                <button type="submit">Create Invoice</button>
+            </form>
+        </div>
+
+        <div class="card" style="overflow-x: auto;">
+            <h3 style="margin-top: 0; margin-bottom: 1rem;">Invoice List</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Client</th>
+                        <th>Service Title</th>
+                        <th>Amount</th>
+                        <th>Date</th>
+                        <th>Status</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="invoice-list">
+                    </tbody>
+            </table>
+        </div>
+    </main>
+
+    <script src="./js/invoices.js"></script>
+</body>
+</html>

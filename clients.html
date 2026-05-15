@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Manage Clients</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav>
+        <a href="index.html">Dashboard</a>
+        <a href="clients.html" style="background: #334155;">Clients</a>
+        <a href="invoices.html">Invoices</a>
+    </nav>
+
+    <main>
+        <h1>Client Management</h1>
+        
+        <div class="card" style="margin-bottom: 2rem;">
+            <h3>Add New Client</h3>
+            <form id="client-form">
+                <input type="text" id="name" placeholder="Full Name" required style="padding: 0.5rem; margin-right: 0.5rem;">
+                <input type="email" id="email" placeholder="Email Address" required style="padding: 0.5rem; margin-right: 0.5rem;">
+                <input type="text" id="company" placeholder="Company (Optional)" style="padding: 0.5rem; margin-right: 0.5rem;">
+                <button type="submit" style="background: #2563eb; color: white; padding: 0.5rem 1rem; border: none; border-radius: 4px; cursor: pointer;">Add Client</button>
+            </form>
+        </div>
+
+        <div class="card">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Company</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="client-list">
+                    </tbody>
+            </table>
+        </div>
+    </main>
+
+    <script src="./js/clients.js"></script>
+</body>
+</html>
